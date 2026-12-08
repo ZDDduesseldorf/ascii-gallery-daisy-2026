@@ -23,7 +23,7 @@ Nach der Übung kannst du:
 
 ## Deine Aufgabe
 
-Füge **ein Stück ASCII-Art** zur gemeinsamen Webseite hinzu. Die Webseite siehst du hier: https://zddduesseldorf.github.io/ascii-gallery-students-2026/
+Füge **ein Stück ASCII-Art** zur gemeinsamen Webseite hinzu. Die Webseite siehst du hier: https://zddduesseldorf.github.io/ascii-gallery-daisy-2026/
 
 ### 1. Issue erstellen
 
